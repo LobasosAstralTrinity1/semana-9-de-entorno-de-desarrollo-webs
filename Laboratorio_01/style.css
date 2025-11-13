@@ -1,0 +1,64 @@
+/* ===== ESTILO GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+/* ===== CONTENEDOR ===== */
+.contenedor {
+    text-align: center;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+    animation: aparecer 1s ease;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== TÍTULOS ===== */
+h1, h2, h3 {
+    margin: 15px 0;
+    transition: transform 0.3s, color 0.3s;
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #00d8ff;
+    text-shadow: 0 0 10px rgba(0, 216, 255, 0.7);
+}
+
+h2 {
+    font-size: 2rem;
+    color: #4fffb0;
+    text-shadow: 0 0 10px rgba(79, 255, 176, 0.7);
+}
+
+h3 {
+    font-size: 1.8rem;
+    color: #ffd54f;
+    text-shadow: 0 0 10px rgba(255, 213, 79, 0.7);
+}
+
+/* ===== EFECTO HOVER ===== */
+h1:hover, h2:hover, h3:hover {
+    transform: scale(1.1);
+    color: #fff;
+}
